@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - ExploreEase</title>
+    <link rel="stylesheet" href="loginregister.css">
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="form-box">
+        <h2>Create Account</h2>
+        <p class="sub-text">Join ExploreEase today</p>
+
+        <!-- IMPORTANT: action + method added -->
+        <form action="RegisterServlet" method="post">
+
+            <div class="input-box">
+                <input type="text" name="fullname" required>
+                <label>Full Name</label>
+            </div>
+
+            <div class="input-box">
+                <input type="email" name="email" required>
+                <label>Email</label>
+            </div>
+
+            <div class="input-box">
+                <input type="password" name="password" required>
+                <label>Password</label>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+
+            <p class="switch">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

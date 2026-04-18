@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - ExploreEase</title>
+    <link rel="stylesheet" href="loginregister.css">
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="form-box">
+        <h2>Welcome Back</h2>
+        <p class="sub-text">Sign in to continue</p>
+
+        <!-- IMPORTANT: action + method added -->
+        <form action="LoginServlet" method="post">
+
+            <div class="input-box">
+                <input type="email" name="email" required>
+                <label>Email</label>
+            </div>
+
+            <div class="input-box">
+                <input type="password" name="password" required>
+                <label>Password</label>
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+
+            <p class="switch">
+                Don't have an account?
+                <a href="register.html">Register</a>
+            </p>
+
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
